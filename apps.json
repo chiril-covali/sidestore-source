@@ -1,12 +1,12 @@
 {
-  "name": "Chiril SideStore Source",
+  "name": "Personal IPA Source",
   "identifier": "com.chirilcovali.sidestore",
   "sourceURL": "https://raw.githubusercontent.com/chiril-covali/sidestore-source/main/apps.json",
   "apps": [
     {
       "name": "YouTube Plus",
       "bundleIdentifier": "com.google.ios.youtube",
-      "developerName": "dayanch96",
+      "developerName": "Chiril",
       "subtitle": "YouTube fără reclame, SponsorBlock și descărcări (v5.2b4)",
       "localizedDescription": "YouTube Plus v5.2b4 (ultima versiune complet gratuită, fără abonament Patreon).\n\nFuncții integrate:\n• Blocare reclame și SponsorBlock\n• Redare în fundal și YouPiP (Picture-in-Picture)\n• YTUHD (deblocare 2K / 4K) și YouQuality\n• Return YouTube Dislikes\n• DontEatMyContent (adaptare Notch / Dynamic Island)\n• Descărcare video și audio",
       "iconURL": "https://raw.githubusercontent.com/chiril-covali/sidestore-source/main/icons/youtube.png",
