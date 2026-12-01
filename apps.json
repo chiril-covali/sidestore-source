@@ -1,0 +1,32 @@
+{
+  "name": "Chiril SideStore Source",
+  "identifier": "com.chirilcovali.sidestore",
+  "sourceURL": "https://raw.githubusercontent.com/chiril-covali/sidestore-source/main/apps.json",
+  "apps": [
+    {
+      "name": "YouTube Plus",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "dayanch96",
+      "subtitle": "YouTube fără reclame, SponsorBlock și descărcări (v5.2b4)",
+      "localizedDescription": "YouTube Plus v5.2b4 (ultima versiune complet gratuită, fără abonament Patreon).\n\nFuncții integrate:\n• Blocare reclame și SponsorBlock\n• Redare în fundal și YouPiP (Picture-in-Picture)\n• YTUHD (deblocare 2K / 4K) și YouQuality\n• Return YouTube Dislikes\n• DontEatMyContent (adaptare Notch / Dynamic Island)\n• Descărcare video și audio",
+      "iconURL": "https://raw.githubusercontent.com/chiril-covali/sidestore-source/main/icons/youtube.png",
+      "tintColor": "#FF0000",
+      "version": "21.07.4",
+      "versionDate": "2026-11-25",
+      "versionDescription": "YouTube 21.07.4 + YouTube Plus v5.2b4 (fără reclame, gratuit) + YouPiP + YTUHD + YouQuality + Return YouTube Dislikes + DontEatMyContent",
+      "downloadURL": "https://github.com/chiril-covali/YouTube-Premium-IPA/releases/download/ytp-2/YouTubePlus_5.2b4.ipa",
+      "size": 125808822,
+      "versions": [
+        {
+          "version": "21.07.4",
+          "date": "2026-11-25",
+          "localizedDescription": "YouTube 21.07.4 + YouTube Plus v5.2b4 (fără reclame, gratuit) + YouPiP + YTUHD + YouQuality + Return YouTube Dislikes + DontEatMyContent",
+          "downloadURL": "https://github.com/chiril-covali/YouTube-Premium-IPA/releases/download/ytp-2/YouTubePlus_5.2b4.ipa",
+          "size": 125808822,
+          "minOSVersion": "16.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
