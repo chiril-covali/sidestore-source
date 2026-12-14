@@ -1,6 +1,7 @@
 {
-  "name": "Personal IPA Source",
+  "name": "Chiril's Source",
   "identifier": "com.chirilcovali.sidestore",
+  "iconURL": "https://raw.githubusercontent.com/chiril-covali/sidestore-source/main/icons/source.png",
   "sourceURL": "https://raw.githubusercontent.com/chiril-covali/sidestore-source/main/apps.json",
   "apps": [
     {
