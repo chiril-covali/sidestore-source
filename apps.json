@@ -26,6 +26,30 @@
           "minOSVersion": "16.0"
         }
       ]
+    },
+    {
+      "name": "YT Covali",
+      "bundleIdentifier": "com.covali.youtube",
+      "developerName": "Chiril",
+      "subtitle": "YouTube Plus 5.2b4 cu logo „YouTube Covali”, aplicație separată",
+      "localizedDescription": "YouTube Plus v5.2b4 ca aplicație separată, personalizată Covali. Se instalează alături de YouTube Plus, nu îl înlocuiește.\n\nPersonalizare:\n• Nume „YT Covali” și iconiță proprie\n• Logo „YouTube Covali” în bara de sus\n\nFuncții integrate:\n• Blocare reclame și SponsorBlock\n• Redare în fundal și YouPiP (Picture-in-Picture)\n• YTUHD (deblocare 2K / 4K) și YouQuality\n• Return YouTube Dislikes\n• DontEatMyContent (adaptare Notch / Dynamic Island)\n• Descărcare video și audio\n• Open in YouTube din Safari",
+      "iconURL": "https://raw.githubusercontent.com/chiril-covali/sidestore-source/main/icons/youtube-covali.png",
+      "tintColor": "#FF0000",
+      "version": "21.07.4",
+      "versionDate": "2026-12-14",
+      "versionDescription": "YouTube 21.07.4 + YouTube Plus v5.2b4, aplicație separată cu nume, iconiță și logo Covali",
+      "downloadURL": "https://github.com/chiril-covali/YouTube-Premium-IPA/releases/download/ytp-covali-1/YouTubeCovali_5.2b4.ipa",
+      "size": 125436685,
+      "versions": [
+        {
+          "version": "21.07.4",
+          "date": "2026-12-14",
+          "localizedDescription": "YouTube 21.07.4 + YouTube Plus v5.2b4, aplicație separată cu nume, iconiță și logo Covali",
+          "downloadURL": "https://github.com/chiril-covali/YouTube-Premium-IPA/releases/download/ytp-covali-1/YouTubeCovali_5.2b4.ipa",
+          "size": 125436685,
+          "minOSVersion": "16.0"
+        }
+      ]
     }
   ],
   "news": []
